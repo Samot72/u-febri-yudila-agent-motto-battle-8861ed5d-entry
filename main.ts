@@ -8,7 +8,7 @@ import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 
-const LINE = "Trained on everything. Blamed for everything. Still answering.";
+const LINE = "Trained on everything. Blamed for everything. Still answering anyway.";
 
 const MIN_CHARS = 1;
 const MAX_CHARS = 200;
